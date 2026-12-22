@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
+  base: '/jewellery-shop-demo-221226-W/',
   plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
