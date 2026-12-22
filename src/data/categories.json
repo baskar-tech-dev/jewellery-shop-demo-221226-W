@@ -1,0 +1,53 @@
+{
+  "individualCategories": [
+    { "slug": "necklaces", "name": "Necklaces", "tamilName": "நெக்லஸ்", "group": "traditional", "heroImage": "/images/cat-necklaces.jpg", "description": "Traditional 22K gold necklaces, Lakshmi chokers, Kemp ruby & emerald pieces." },
+    { "slug": "harams", "name": "Harams", "tamilName": "ஹாரம்", "group": "traditional", "heroImage": "/images/cat-haram.jpg", "description": "Ceremonial Kasu, Lakshmi, Mango, Peacock, and layered bridal harams." },
+    { "slug": "temple-jewellery", "name": "Temple Jewellery", "tamilName": "கோவில் நகைகள்", "group": "traditional", "heroImage": "/images/col-temple.jpg", "description": "Sacred Nakshi Lakshmi, Ganesha, and peacock repoussé ornaments." },
+    { "slug": "earrings", "name": "Earrings", "tamilName": "காதணி", "group": "traditional", "heroImage": "/images/cat-earrings.jpg", "description": "Chandbali, Kemp drops, gold studs, and hanging earrings." },
+    { "slug": "jhumkas", "name": "Jhumkas", "tamilName": "ஜிமிக்கி", "group": "traditional", "heroImage": "/images/cat-earrings.jpg", "description": "Traditional bell jhumkas and antique temple jhumkas with pearl drops." },
+    { "slug": "bangles", "name": "Bangles", "tamilName": "வளையல்", "group": "traditional", "heroImage": "/images/cat-bangles.jpg", "description": "Nakshi, Kada, Kemp ruby, and everyday 22K gold bangles." },
+    { "slug": "bracelets", "name": "Bracelets", "tamilName": "பிரேஸ்லெட்", "group": "contemporary", "heroImage": "/images/col-diamond.jpg", "description": "Artisanal gold and diamond-accented bracelets for modern styling." },
+    { "slug": "rings", "name": "Rings", "tamilName": "மோதிரம்", "group": "contemporary", "heroImage": "/images/cat-rings.jpg", "description": "Traditional gold rings, solitaire bridal rings, and men's signets." },
+    { "slug": "chains", "name": "Chains", "tamilName": "சங்கிலி", "group": "contemporary", "heroImage": "/images/cat-chains.jpg", "description": "Plain, rope, box, and designer 22K gold chains." },
+    { "slug": "pendants", "name": "Pendants", "tamilName": "பதக்கம்", "group": "traditional", "heroImage": "/images/col-pendant.jpg", "description": "Lakshmi, Ganesha, and temple Nakshi pendants." },
+    { "slug": "vanki", "name": "Vanki", "tamilName": "வங்கி", "group": "special", "heroImage": "/images/cat-vanki.jpg", "description": "Traditional V-shaped South Indian bridal armlets with peacock motifs." },
+    { "slug": "oddiyanam", "name": "Oddiyanam", "tamilName": "ஒட்டியாணம்", "group": "special", "heroImage": "/images/cat-oddiyanam.jpg", "description": "Hand-carved 22K gold bridal waist belts with Lakshmi embossing." },
+    { "slug": "nethi-chutti", "name": "Nethi Chutti", "tamilName": "நெத்திச்சுட்டி", "group": "special", "heroImage": "/images/cat-bridal.jpg", "description": "Bridal forehead ornament framing the parting with temple drops." },
+    { "slug": "rakodi", "name": "Rakodi", "tamilName": "ராக்கோடி", "group": "special", "heroImage": "/images/col-pendant.jpg", "description": "Circular temple hair ornament worn at the crown of the bridal braid." },
+    { "slug": "jada-billai", "name": "Jada Billai", "tamilName": "ஜடை பில்லை", "group": "special", "heroImage": "/images/cat-vanki.jpg", "description": "Graduated gold braid ornaments for traditional South Indian bridal hair." },
+    { "slug": "surya-chandran", "name": "Surya Chandran", "tamilName": "சூரிய சந்திரன்", "group": "special", "heroImage": "/images/col-temple.jpg", "description": "Celestial sun and crescent moon hairpins for classical dance and Muhurtham." },
+    { "slug": "mookuthi", "name": "Mookuthi", "tamilName": "மூக்குத்தி", "group": "special", "heroImage": "/images/cat-mookuthi.jpg", "description": "Traditional Tamil diamond and Kemp stone nose studs." },
+    { "slug": "nose-rings", "name": "Nose Rings", "tamilName": "நத்து / மூக்கு வளையம்", "group": "special", "heroImage": "/images/cat-mookuthi.jpg", "description": "Bridal Nath and delicate gold nose hoops." },
+    { "slug": "thali-chains", "name": "Thali Chains", "tamilName": "தாலி சங்கிலி", "group": "special", "heroImage": "/images/cat-chains.jpg", "description": "Sacred 22K Mugappu and traditional gold Thali chains." },
+    { "slug": "anklets", "name": "Anklets", "tamilName": "கொலுசு", "group": "special", "heroImage": "/images/cat-bangles.jpg", "description": "Traditional bridal and ceremonial gold & silver-gold anklets." },
+    { "slug": "toe-rings", "name": "Toe Rings", "tamilName": "மெட்டி", "group": "special", "heroImage": "/images/cat-rings.jpg", "description": "Traditional ceremonial Metti toe rings." },
+    { "slug": "mens-jewellery", "name": "Men's Jewellery", "tamilName": "ஆண்கள் நகைகள்", "group": "mens-kids", "heroImage": "/images/cat-chains.jpg", "description": "Men's heavy gold chains, rings, kadas, and bracelets." },
+    { "slug": "childrens-jewellery", "name": "Children's Jewellery", "tamilName": "குழந்தைகள் நகைகள்", "group": "mens-kids", "heroImage": "/images/everyday-gold.jpg", "description": "Kappu bangles, tiny jhumkas, waist chains, and naming ceremony gifts." }
+  ],
+  "exploreTiles": [
+    { "id": "necklaces", "name": "Necklaces", "tamil": "நெக்லஸ்", "image": "/images/cat-necklaces.jpg", "span": "tall" },
+    { "id": "harams", "name": "Haram", "tamil": "ஹாரம்", "image": "/images/cat-haram.jpg", "span": "wide" },
+    { "id": "earrings", "name": "Earrings", "tamil": "காதணி", "image": "/images/cat-earrings.jpg", "span": "square" },
+    { "id": "bangles", "name": "Bangles", "tamil": "வளையல்", "image": "/images/cat-bangles.jpg", "span": "square" },
+    { "id": "rings", "name": "Rings", "tamil": "மோதிரம்", "image": "/images/cat-rings.jpg", "span": "square" },
+    { "id": "chains", "name": "Chains", "tamil": "சங்கிலி", "image": "/images/cat-chains.jpg", "span": "wide" },
+    { "id": "vanki", "name": "Vanki", "tamil": "வங்கி", "image": "/images/cat-vanki.jpg", "span": "square" },
+    { "id": "oddiyanam", "name": "Oddiyanam", "tamil": "ஒட்டியாணம்", "image": "/images/cat-oddiyanam.jpg", "span": "wide" },
+    { "id": "mookuthi", "name": "Nose Pins", "tamil": "மூக்குத்தி", "image": "/images/cat-mookuthi.jpg", "span": "square" },
+    { "id": "temple-jewellery", "name": "Bridal Jewellery", "tamil": "மணப்பெண் நகைகள்", "image": "/images/cat-bridal.jpg", "span": "tall" },
+    { "id": "anklets", "name": "Anklets", "tamil": "கொலுசு", "image": "/images/cat-bangles.jpg", "span": "square" }
+  ],
+  "catalogGroups": [
+    { "code": "A", "id": "necklaces", "name": "Gold Necklaces", "enabled": true, "items": ["Traditional Gold Necklace", "Antique Gold Necklace", "Temple Necklace", "Lakshmi Necklace", "Mango Design Necklace", "Ruby Stone Necklace", "Emerald Stone Necklace", "Contemporary Necklace", "Short Gold Necklace", "Long Gold Necklace"] },
+    { "code": "B", "id": "harams", "name": "Haram Collection", "enabled": true, "items": ["Kasu Haram", "Lakshmi Haram", "Mango Haram", "Temple Haram", "Peacock Haram", "Bridal Long Haram", "Traditional Gold Layered Haram", "Contemporary Long Haram"] },
+    { "code": "C", "id": "temple-jewellery", "name": "Temple Jewellery", "enabled": true, "items": ["Lakshmi Temple Necklace", "Ganesha Pendant Necklace", "Peacock Temple Necklace", "Antique Temple Earrings", "Traditional Temple Bangles", "Temple Jewellery Sets"] },
+    { "code": "D", "id": "earrings", "name": "Earrings & Jhumkas", "enabled": true, "items": ["Traditional Jhumka", "Temple Jhumka", "Chandbali", "Gold Studs", "Hanging Earrings", "Ruby Stone Earrings", "Emerald Earrings", "Antique Earrings", "Bridal Earrings", "Contemporary Earrings"] },
+    { "code": "E", "id": "bangles", "name": "Bangles & Bracelets", "enabled": true, "items": ["Traditional Gold Bangles", "Antique Bangles", "Kada Bangles", "Nakshi Bangles", "Ruby Stone Bangles", "Temple Bangles", "Gold Bracelets", "Designer Bracelets"] },
+    { "code": "F", "id": "rings", "name": "Rings", "enabled": true, "items": ["Traditional Gold Rings", "Men's Gold Rings", "Women's Gold Rings", "Stone Rings", "Bridal Rings", "Contemporary Rings"] },
+    { "code": "G", "id": "chains", "name": "Chains", "enabled": true, "items": ["Plain Gold Chains", "Rope Chains", "Box Chains", "Traditional Chains", "Men's Gold Chains", "Women's Gold Chains", "Designer Chains"] },
+    { "code": "H", "id": "vanki", "name": "South Indian Special Ornaments", "enabled": true, "items": ["Vanki / Armlet", "Oddiyanam / Waist Belt", "Nethi Chutti", "Rakodi", "Jada Billai", "Surya Chandran", "Mookuthi", "Nose Rings", "Thali Chains", "Anklets", "Toe Rings"] },
+    { "code": "I", "id": "temple-jewellery", "name": "Bridal Collection", "enabled": true, "items": ["Complete Bridal Jewellery Sets", "Traditional Wedding Haram", "Bridal Necklace", "Bridal Jhumka", "Bridal Vanki", "Bridal Oddiyanam", "Bridal Bangles", "Bridal Maang Tikka"] },
+    { "code": "J", "id": "mens-jewellery", "name": "Men's & Children's Jewellery", "enabled": true, "items": ["Men's Gold Chains", "Men's Gold Rings", "Gold Kada", "Baby Kappu Bangles", "Naming Ceremony Gifts"] },
+    { "code": "K", "id": "bracelets", "name": "Diamond Jewellery", "enabled": true, "items": ["Diamond Rings", "Diamond Earrings", "Diamond Pendants", "Diamond Necklace Sets", "Diamond Bracelets"] }
+  ]
+}

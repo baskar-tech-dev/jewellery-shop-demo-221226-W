@@ -1,0 +1,32 @@
+{
+  "name": "Sri Varalakshmi Gold & Diamonds",
+  "shortName": "Sri Varalakshmi",
+  "tamilTagline": "பாரம்பரியம் · பெருமை · பொன்",
+  "tagline": "Our Heritage. Your Grandeur.",
+  "whatsappNumber": "919842200000",
+  "whatsappDisplay": "+91 98422 00000",
+  "phoneDisplay": "+91 421 224 8800",
+  "email": "concierge@srivaralakshmijewels.com",
+  "showroom": {
+    "name": "Flagship Heritage Showroom",
+    "addressLine1": "148 Kumaran Road",
+    "addressLine2": "Tiruppur, Tamil Nadu 641601",
+    "hours": "Monday – Sunday · 10:00 AM to 8:30 PM",
+    "coordinatesLabel": "11.1085° N · 77.3411° E",
+    "directionsUrl": "https://maps.google.com/?q=Kumaran+Road+Tiruppur+Tamil+Nadu"
+  },
+  "social": [
+    { "label": "Facebook", "url": "https://facebook.com" },
+    { "label": "Instagram", "url": "https://instagram.com" },
+    { "label": "YouTube", "url": "https://youtube.com" }
+  ],
+  "navigation": [
+    { "label": "Home", "to": "/" },
+    { "label": "Collections", "to": "/collections/royal-heritage" },
+    { "label": "Jewellery", "to": "/jewellery" },
+    { "label": "Bridal", "to": "/bridal" },
+    { "label": "Our Story", "to": "/about" },
+    { "label": "Showroom", "to": "/showroom" },
+    { "label": "Contact", "to": "/contact" }
+  ]
+}

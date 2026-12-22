@@ -1,0 +1,35 @@
+{
+  "heritage": {
+    "eyebrow": "Our Heritage",
+    "heading": "ROOTED IN TRADITION. MADE FOR GENERATIONS.",
+    "description": "From sacred temple architecture and glowing brass Kuthuvilakku lamps to luminous Kanjeevaram silk, every ornament is conceived as a cultural heirloom meant to be cherished across generations.",
+    "image": "/images/heritage-lamp.jpg"
+  },
+  "whyChooseUs": [
+    {
+      "label": "Quality",
+      "title": "Pure 22K & 18K Gold",
+      "detail": "Crafted to strict 916 (22K) and 750 (18K) purity standards with transparent weight documentation."
+    },
+    {
+      "label": "Hallmark",
+      "title": "BIS Hallmarked Assurance",
+      "detail": "Every ornament carries official hallmark purity stamping for complete peace of mind."
+    },
+    {
+      "label": "Artistry",
+      "title": "Authentic Temple Craft",
+      "detail": "Dedicated Nakshi, Kasu Mala, Vanki, and Oddiyanam workmanship inspected under magnification."
+    },
+    {
+      "label": "Assistance",
+      "title": "Personal Bridal Guidance",
+      "detail": "Attentive styling assistance to match your Kanjeevaram saree and ceremony traditions."
+    },
+    {
+      "label": "Showroom",
+      "title": "Unhurried Salon Experience",
+      "detail": "Warm, welcoming showroom galleries in Tiruppur designed for family consultations."
+    }
+  ]
+}

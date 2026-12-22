@@ -1,0 +1,87 @@
+{
+  "hero": {
+    "eyebrow": "SOUTH INDIAN HERITAGE · TRADITIONAL GOLD COLLECTION",
+    "tamilEyebrow": "தென்னிந்திய பாரம்பரியம்",
+    "headlineLine1": "OUR HERITAGE.",
+    "headlineLine2": "YOUR GRANDEUR.",
+    "subcopy": "Discover the beauty of South Indian gold jewellery, where every ornament celebrates tradition, artistry and timeless elegance.",
+    "primaryCta": "Explore Collections",
+    "secondaryCta": "Bridal Couture",
+    "spotlight": {
+      "title": "TEMPLE NAKSHI",
+      "subtitle": "A celebration of traditional artistry.",
+      "category": "Traditional Lakshmi Jewellery",
+      "image": "/images/col-temple.jpg",
+      "to": "/collections/temple-nakshi-collection"
+    },
+    "videoConfig": {
+      "desktopMp4": "/media/hero/hero-section-wide.mp4",
+      "mobileMp4": "/media/hero/hero-section-mobile.mp4",
+      "poster": "/images/bridal-kanjeevaram.jpg",
+      "desktopObjectPosition": "64% 22%",
+      "mobileObjectPosition": "50% 15%",
+      "playbackRate": 0.6
+    },
+    "modelImage": "/images/bridal-kanjeevaram.jpg",
+    "detailImage": "/images/col-pendant.jpg",
+    "slides": [
+      {
+        "id": "01",
+        "label": "Temple Nakshi",
+        "modelImage": "/images/hero-model.jpg",
+        "detailImage": "/images/col-pendant.jpg"
+      },
+      {
+        "id": "02",
+        "label": "Muhurtham Bridal",
+        "modelImage": "/images/bridal-kanjeevaram.jpg",
+        "detailImage": "/images/cat-haram.jpg"
+      },
+      {
+        "id": "03",
+        "label": "Antique Treasures",
+        "modelImage": "/images/col-temple.jpg",
+        "detailImage": "/images/antique-flatlay.jpg"
+      }
+    ]
+  },
+  "templeFeature": {
+    "eyebrow": "Sacred Temple Artistry",
+    "heading": "DIVINITY IN EVERY DETAIL.",
+    "description": "Hand-chased Lakshmi medallions, peacock harams, kasu malas, and temple jhumkas sculpted in luminous 22K gold.",
+    "mainImage": "/images/col-temple.jpg",
+    "overlapImage": "/images/col-pendant.jpg"
+  },
+  "bridalCampaign": {
+    "eyebrow": "South Indian Bridal Editorial",
+    "heading": "A BRIDE. A LEGACY. A THOUSAND MEMORIES.",
+    "description": "Draped in crimson Kanjeevaram silk and adorned with layered temple harams, jhumkas, vanki, and oddiyanam crafted for the Muhurtham hour.",
+    "image": "/images/bridal-kanjeevaram.jpg"
+  },
+  "antiqueCollection": {
+    "eyebrow": "Antique Treasures",
+    "heading": "TIMELESS BEAUTY NEVER AGES.",
+    "description": "Richly patinated 22K gold ornaments inlaid with Kemp rubies, emerald stones, and traditional kasu coin artistry.",
+    "image": "/images/antique-flatlay.jpg",
+    "accentImage": "/images/cat-earrings.jpg"
+  },
+  "everydayGold": {
+    "eyebrow": "Everyday Gold",
+    "heading": "BEAUTY FOR EVERY SINGLE DAY.",
+    "description": "Featherlight 22K daily-wear chains, minimal bangles, sleek rings, and classic studs designed for sunlit mornings.",
+    "image": "/images/everyday-gold.jpg"
+  },
+  "craftsmanship": {
+    "eyebrow": "Artisan Atelier",
+    "heading": "MADE WITH PATIENCE. CARRIED WITH PRIDE.",
+    "description": "Every Nakshi relief, granulation bead, and stone bezel is shaped by patient hands—honouring South Indian goldsmithing traditions.",
+    "image": "/images/craft-artisan.jpg",
+    "detailImage": "/images/col-pendant.jpg"
+  },
+  "finalEnquiry": {
+    "eyebrow": "Private Consultation",
+    "heading": "YOUR STORY DESERVES SOMETHING EXTRAORDINARY.",
+    "description": "Visit our showroom or connect with our jewellery specialists on WhatsApp for personalised bridal and heirloom guidance.",
+    "image": "/images/cat-bridal.jpg"
+  }
+}

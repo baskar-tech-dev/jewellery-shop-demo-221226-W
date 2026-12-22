@@ -1,0 +1,1022 @@
+[
+  {
+    "code": "SVGD-001",
+    "name": "Thanjavur Lakshmi Temple Haram",
+    "designStyle": "Temple Nakshi Repoussé",
+    "category": "Harams",
+    "categoryId": "harams",
+    "categoryIds": [
+      "harams",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-collection",
+      "temple-bridal",
+      "royal-heritage"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "pooja",
+      "housewarming"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "akshaya-tritiya",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "68.4 g",
+    "featured": true,
+    "mainImage": "/images/col-temple.jpg",
+    "altImage": "/images/col-pendant.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Hand-embossed 22K Lakshmi temple haram with Nakshi lotus medallions and gold pearl drops."
+  },
+  {
+    "code": "SVGD-002",
+    "name": "Madurai Kasu Mala Long Haram",
+    "designStyle": "Heritage Coin Mala",
+    "category": "Harams",
+    "categoryId": "harams",
+    "categoryIds": [
+      "harams",
+      "necklaces"
+    ],
+    "collectionSlugs": [
+      "royal-heritage",
+      "traditional-bridal",
+      "temple-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "seemantham",
+      "sathabhishekam",
+      "sashtiapthapoorthi"
+    ],
+    "festivalSlugs": [
+      "akshaya-tritiya",
+      "onam",
+      "pongal"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "84.0 g",
+    "featured": true,
+    "mainImage": "/images/cat-haram.jpg",
+    "altImage": "/images/antique-flatlay.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Overlapping 22K gold Lakshmi coins individually stamped and articulated for fluid bridal drape."
+  },
+  {
+    "code": "SVGD-003",
+    "name": "Kaveri Nakshi Temple Bangles",
+    "designStyle": "Carved Nakshi Kada",
+    "category": "Bangles",
+    "categoryId": "bangles",
+    "categoryIds": [
+      "bangles",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-collection",
+      "antique-treasures",
+      "muhurtham"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "seemantham",
+      "baby-shower",
+      "sashtiapthapoorthi"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "aadi-perukku",
+      "karthigai-deepam"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "42.0 g",
+    "featured": true,
+    "mainImage": "/images/cat-bangles.jpg",
+    "altImage": "/images/antique-flatlay.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Pair of deep-carved 22K Nakshi bangles featuring peacock motifs and concealed screw clasps."
+  },
+  {
+    "code": "SVGD-004",
+    "name": "Meenakshi Bell Temple Jhumka",
+    "designStyle": "Kemp & Bell Jhumka",
+    "category": "Jhumkas",
+    "categoryId": "jhumkas",
+    "categoryIds": [
+      "jhumkas",
+      "earrings",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "temple-collection",
+      "reception"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "reception",
+      "bharatanatyam",
+      "kaadhu-kuthu"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "deepavali",
+      "thai-pongal"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "24.6 g",
+    "featured": true,
+    "mainImage": "/images/cat-earrings.jpg",
+    "altImage": "/images/bridal-kanjeevaram.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional dome jhumkas suspended from floral Kemp studs with hand-strung gold droplets."
+  },
+  {
+    "code": "SVGD-005",
+    "name": "Mayura Temple Vanki Armlet",
+    "designStyle": "Peacock Bridal Vanki",
+    "category": "Vanki",
+    "categoryId": "vanki",
+    "categoryIds": [
+      "vanki",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "temple-bridal",
+      "temple-collection"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "bharatanatyam"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "vinayagar-chaturthi",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "38.5 g",
+    "featured": true,
+    "mainImage": "/images/cat-vanki.jpg",
+    "altImage": "/images/bridal-kanjeevaram.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional V-shaped South Indian bridal armlet crowned with peacock and ruby temple work."
+  },
+  {
+    "code": "SVGD-006",
+    "name": "Surya Lakshmi Oddiyanam Belt",
+    "designStyle": "Articulated Temple Waist Belt",
+    "category": "Oddiyanam",
+    "categoryId": "oddiyanam",
+    "categoryIds": [
+      "oddiyanam",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "royal-bridal",
+      "traditional-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "bharatanatyam"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "navaratri"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "165.0 g",
+    "featured": true,
+    "mainImage": "/images/cat-oddiyanam.jpg",
+    "altImage": "/images/cat-bridal.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Articulated bridal waist belt crafted in 22K gold with Lakshmi relief and mango border detailing."
+  },
+  {
+    "code": "SVGD-007",
+    "name": "Poompuhar Ruby Mango Necklace",
+    "designStyle": "Tamil Manga Mala",
+    "category": "Necklaces",
+    "categoryId": "necklaces",
+    "categoryIds": [
+      "necklaces"
+    ],
+    "collectionSlugs": [
+      "antique-treasures",
+      "traditional-bridal",
+      "engagement"
+    ],
+    "occasionSlugs": [
+      "engagement",
+      "seemantham",
+      "wedding-muhurtham",
+      "family-celebrations"
+    ],
+    "festivalSlugs": [
+      "thai-pongal",
+      "aadi-perukku",
+      "deepavali"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "52.0 g",
+    "featured": true,
+    "mainImage": "/images/cat-necklaces.jpg",
+    "altImage": "/images/antique-flatlay.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Classic Tamil Manga Mala necklace set with vibrant Kemp rubies in an antique gold finish."
+  },
+  {
+    "code": "SVGD-008",
+    "name": "Chettinad Kemp & Emerald Set",
+    "designStyle": "Antique Kemp & Emerald",
+    "category": "Necklaces",
+    "categoryId": "necklaces",
+    "categoryIds": [
+      "necklaces",
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "antique-treasures",
+      "royal-heritage"
+    ],
+    "occasionSlugs": [
+      "reception",
+      "anniversary",
+      "sashtiapthapoorthi"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "tamil-new-year",
+      "navaratri"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "61.8 g",
+    "featured": true,
+    "mainImage": "/images/antique-flatlay.jpg",
+    "altImage": "/images/col-pendant.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Antique-finished 22K gold suite pairing deep cabochon emeralds with heritage ruby settings."
+  },
+  {
+    "code": "SVGD-009",
+    "name": "Nithya Layered 22K Gold Chain",
+    "designStyle": "Everyday Herringbone & Box",
+    "category": "Chains",
+    "categoryId": "chains",
+    "categoryIds": [
+      "chains",
+      "mens-jewellery"
+    ],
+    "collectionSlugs": [
+      "everyday-gold",
+      "daily-wear",
+      "lightweight-gold",
+      "mens-collection"
+    ],
+    "occasionSlugs": [
+      "birthday",
+      "family-celebrations",
+      "anniversary"
+    ],
+    "festivalSlugs": [
+      "pongal",
+      "tamil-new-year"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "16.4 g",
+    "featured": true,
+    "mainImage": "/images/cat-chains.jpg",
+    "altImage": "/images/everyday-gold.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Supple everyday herringbone and box chains engineered for daily comfort and luminous drape."
+  },
+  {
+    "code": "SVGD-010",
+    "name": "Aurelia Diamond & Gold Ring",
+    "designStyle": "Contemporary Solitaire",
+    "category": "Rings",
+    "categoryId": "rings",
+    "categoryIds": [
+      "rings"
+    ],
+    "collectionSlugs": [
+      "contemporary-designs",
+      "engagement",
+      "office-wear",
+      "contemporary-bridal"
+    ],
+    "occasionSlugs": [
+      "engagement",
+      "reception",
+      "anniversary",
+      "birthday"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "tamil-new-year"
+    ],
+    "purity": "18K Gold & Diamonds",
+    "weight": "6.8 g",
+    "featured": true,
+    "mainImage": "/images/cat-rings.jpg",
+    "altImage": "/images/col-diamond.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Contemporary solitaire ring framed in warm 18K gold with precision-set natural diamonds."
+  },
+  {
+    "code": "SVGD-011",
+    "name": "Maragatham Bridal Mookuthi",
+    "designStyle": "Traditional Tamil Nose Stud",
+    "category": "Mookuthi",
+    "categoryId": "mookuthi",
+    "categoryIds": [
+      "mookuthi",
+      "nose-rings"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "traditional-everyday",
+      "muhurtham"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "pooja",
+      "family-celebrations"
+    ],
+    "festivalSlugs": [
+      "aadi-perukku",
+      "varalakshmi-vratham"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "2.4 g",
+    "featured": false,
+    "mainImage": "/images/cat-mookuthi.jpg",
+    "altImage": "/images/bridal-kanjeevaram.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional Tamil seven-stone mookuthi crafted in 22K gold for auspicious daily and bridal wear."
+  },
+  {
+    "code": "SVGD-012",
+    "name": "Muhurtham Complete Bridal Suite",
+    "designStyle": "Grand South Indian Bridal",
+    "category": "Temple Jewellery",
+    "categoryId": "temple-jewellery",
+    "categoryIds": [
+      "temple-jewellery",
+      "harams",
+      "necklaces"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "royal-bridal",
+      "muhurtham"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "reception"
+    ],
+    "festivalSlugs": [
+      "akshaya-tritiya",
+      "deepavali"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "210.0 g",
+    "featured": false,
+    "mainImage": "/images/cat-bridal.jpg",
+    "altImage": "/images/bridal-kanjeevaram.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Complete South Indian wedding ensemble uniting haram, choker, tikka, vanki, and jhumkas."
+  },
+  {
+    "code": "SVGD-013",
+    "name": "Ganesha & Lakshmi Nakshi Pendant",
+    "designStyle": "Sacred Temple Pendant",
+    "category": "Pendants",
+    "categoryId": "pendants",
+    "categoryIds": [
+      "pendants",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-collection",
+      "gifting",
+      "kids-collection"
+    ],
+    "occasionSlugs": [
+      "pooja",
+      "housewarming",
+      "naming-ceremony",
+      "annaprasana"
+    ],
+    "festivalSlugs": [
+      "vinayagar-chaturthi",
+      "varalakshmi-vratham",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "14.5 g",
+    "featured": false,
+    "mainImage": "/images/col-pendant.jpg",
+    "altImage": "/images/col-temple.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Intricate hand-chased 22K gold Lakshmi and temple pendant framed with Kemp rubies."
+  },
+  {
+    "code": "SVGD-014",
+    "name": "Kalyani Nethi Chutti & Rakodi",
+    "designStyle": "Bridal Hair & Forehead Ornament",
+    "category": "Nethi Chutti",
+    "categoryId": "nethi-chutti",
+    "categoryIds": [
+      "nethi-chutti",
+      "rakodi",
+      "jada-billai"
+    ],
+    "collectionSlugs": [
+      "bridal-dreams",
+      "royal-bridal",
+      "temple-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "bharatanatyam"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "34.0 g",
+    "featured": false,
+    "mainImage": "/images/cat-bridal.jpg",
+    "altImage": "/images/bridal-kanjeevaram.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional South Indian Nethi Chutti forehead piece paired with circular Rakodi and Jada Billai motifs."
+  },
+  {
+    "code": "SVGD-015",
+    "name": "Natya Surya Chandran Set",
+    "designStyle": "Classical Dance Celestial Pins",
+    "category": "Surya Chandran",
+    "categoryId": "surya-chandran",
+    "categoryIds": [
+      "surya-chandran",
+      "rakodi",
+      "jada-billai"
+    ],
+    "collectionSlugs": [
+      "temple-collection"
+    ],
+    "occasionSlugs": [
+      "bharatanatyam",
+      "pooja"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "18.8 g",
+    "featured": false,
+    "mainImage": "/images/col-temple.jpg",
+    "altImage": "/images/cat-vanki.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Sun and crescent moon temple hairpins crafted for Bharatanatyam arangetram and Muhurtham."
+  },
+  {
+    "code": "SVGD-016",
+    "name": "Mangalyam Mugappu Thali Chain",
+    "designStyle": "Sacred Tamil Thali Kodi",
+    "category": "Thali Chains",
+    "categoryId": "thali-chains",
+    "categoryIds": [
+      "thali-chains",
+      "chains"
+    ],
+    "collectionSlugs": [
+      "muhurtham",
+      "traditional-everyday"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "anniversary",
+      "sathabhishekam"
+    ],
+    "festivalSlugs": [
+      "aadi-perukku",
+      "varalakshmi-vratham"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "48.0 g",
+    "featured": false,
+    "mainImage": "/images/cat-chains.jpg",
+    "altImage": "/images/hero-detail.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional 22K gold Thali Kodi chain featuring hand-engraved floral Mugappu side-clasps."
+  },
+  {
+    "code": "SVGD-017",
+    "name": "Sangeetham Ceremonial Anklets & Metti",
+    "designStyle": "Bridal Kolusu & Toe Rings",
+    "category": "Anklets",
+    "categoryId": "anklets",
+    "categoryIds": [
+      "anklets",
+      "toe-rings"
+    ],
+    "collectionSlugs": [
+      "traditional-bridal",
+      "muhurtham"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "seemantham",
+      "baby-shower"
+    ],
+    "festivalSlugs": [
+      "thai-pongal",
+      "pongal"
+    ],
+    "purity": "22K Gold Finish",
+    "weight": "36.0 g",
+    "featured": false,
+    "mainImage": "/images/cat-bangles.jpg",
+    "altImage": "/images/cat-rings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Articulated bridal anklets paired with traditional ceremonial Metti toe rings."
+  },
+  {
+    "code": "SVGD-018",
+    "name": "Lumière Diamond & Gold Bracelet",
+    "designStyle": "Contemporary Fine Bracelet",
+    "category": "Bracelets",
+    "categoryId": "bracelets",
+    "categoryIds": [
+      "bracelets",
+      "contemporary-designs"
+    ],
+    "collectionSlugs": [
+      "contemporary-designs",
+      "engagement",
+      "reception",
+      "office-wear",
+      "modern-gold"
+    ],
+    "occasionSlugs": [
+      "engagement",
+      "reception",
+      "anniversary",
+      "birthday"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "tamil-new-year"
+    ],
+    "purity": "18K Gold & VVS Diamonds",
+    "weight": "14.2 g",
+    "featured": false,
+    "mainImage": "/images/col-diamond.jpg",
+    "altImage": "/images/cat-rings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Sleek architectural 18K gold bracelet set with calibrated natural diamonds."
+  },
+  {
+    "code": "SVGD-019",
+    "name": "Chola Men's Box Chain & Signet Kada",
+    "designStyle": "Men's Heritage Gold",
+    "category": "Men's Jewellery",
+    "categoryId": "mens-jewellery",
+    "categoryIds": [
+      "mens-jewellery",
+      "chains",
+      "rings",
+      "bangles"
+    ],
+    "collectionSlugs": [
+      "mens-collection",
+      "royal-heritage"
+    ],
+    "occasionSlugs": [
+      "engagement",
+      "wedding-muhurtham",
+      "sashtiapthapoorthi",
+      "birthday"
+    ],
+    "festivalSlugs": [
+      "pongal",
+      "deepavali"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "44.0 g",
+    "featured": false,
+    "mainImage": "/images/cat-chains.jpg",
+    "altImage": "/images/cat-rings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Substantial 22K gold men's box chain paired with a clean-beveled signet ring."
+  },
+  {
+    "code": "SVGD-020",
+    "name": "Bala Kappu Baby Gold Bangles",
+    "designStyle": "Children's Smooth Kappu",
+    "category": "Children's Jewellery",
+    "categoryId": "childrens-jewellery",
+    "categoryIds": [
+      "childrens-jewellery",
+      "bangles"
+    ],
+    "collectionSlugs": [
+      "kids-collection",
+      "gifting"
+    ],
+    "occasionSlugs": [
+      "kaadhu-kuthu",
+      "naming-ceremony",
+      "annaprasana",
+      "baby-shower",
+      "birthday"
+    ],
+    "festivalSlugs": [
+      "vijayadashami",
+      "akshaya-tritiya",
+      "onam"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "8.4 g",
+    "featured": false,
+    "mainImage": "/images/everyday-gold.jpg",
+    "altImage": "/images/cat-bangles.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Smooth-finished 22K gold baby kappu bangles crafted with gentle rounded edges for little wrists."
+  },
+  {
+    "code": "SVGD-EAR-01",
+    "name": "Gold Stud Earrings",
+    "designStyle": "Floral Filigree Stud",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "everyday-gold",
+      "daily-wear"
+    ],
+    "occasionSlugs": [
+      "kaadhu-kuthu",
+      "birthday",
+      "family-celebrations"
+    ],
+    "festivalSlugs": [
+      "pongal",
+      "tamil-new-year"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "6.2 g",
+    "featured": false,
+    "mainImage": "/images/earrings/gold-stud-earrings.jpg",
+    "altImage": "/images/earrings/gold-stud-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Traditional South Indian 22K gold floral filigree stud earrings with a delicate beaded border."
+  },
+  {
+    "code": "SVGD-EAR-02",
+    "name": "Lakshmi Earrings",
+    "designStyle": "Lakshmi Temple Relief",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "lakshmi-collection",
+      "temple-nakshi-collection"
+    ],
+    "occasionSlugs": [
+      "pooja",
+      "wedding-muhurtham",
+      "housewarming"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "akshaya-tritiya"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "16.5 g",
+    "featured": false,
+    "mainImage": "/images/earrings/lakshmi-earrings.jpg",
+    "altImage": "/images/earrings/lakshmi-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "22K gold Lakshmi temple earrings embossed with lotus medallions and hanging ghungroo drops."
+  },
+  {
+    "code": "SVGD-EAR-03",
+    "name": "Temple Earrings",
+    "designStyle": "Gopuram Temple Carving",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-nakshi-collection",
+      "temple-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "bharatanatyam",
+      "pooja"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "vijayadashami"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "19.8 g",
+    "featured": false,
+    "mainImage": "/images/earrings/temple-earrings.jpg",
+    "altImage": "/images/earrings/temple-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "South Indian 22K gold temple earrings featuring gopuram architectural carvings and tiered gold drops."
+  },
+  {
+    "code": "SVGD-EAR-04",
+    "name": "Ruby Gold Earrings",
+    "designStyle": "Kemp Ruby Gold",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "ruby-collection",
+      "kemp-collection"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "reception",
+      "seemantham"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "navaratri"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "18.2 g",
+    "featured": false,
+    "mainImage": "/images/earrings/ruby-gold-earrings.jpg",
+    "altImage": "/images/earrings/ruby-gold-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "22K gold earrings inlaid with vibrant crimson Kemp ruby cabochons in floral paisley settings."
+  },
+  {
+    "code": "SVGD-EAR-05",
+    "name": "Emerald Gold Earrings",
+    "designStyle": "Emerald Cabochon Temple",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "emerald-collection",
+      "palakka-collection"
+    ],
+    "occasionSlugs": [
+      "reception",
+      "engagement",
+      "anniversary"
+    ],
+    "festivalSlugs": [
+      "tamil-new-year",
+      "onam"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "17.4 g",
+    "featured": false,
+    "mainImage": "/images/earrings/emerald-gold-earrings.jpg",
+    "altImage": "/images/earrings/emerald-gold-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "South Indian 22K gold earrings set with deep green emerald cabochons and pearl drops."
+  },
+  {
+    "code": "SVGD-EAR-06",
+    "name": "Chandbali Earrings",
+    "designStyle": "Crescent Filigree Chandbali",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "royal-heritage",
+      "reception"
+    ],
+    "occasionSlugs": [
+      "reception",
+      "wedding-muhurtham",
+      "engagement"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "karthigai-deepam"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "22.0 g",
+    "featured": false,
+    "mainImage": "/images/earrings/chandbali-earrings.jpg",
+    "altImage": "/images/earrings/chandbali-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Crescent moon 22K gold Chandbali earrings finished with fine filigree and seed pearl fringe."
+  },
+  {
+    "code": "SVGD-EAR-07",
+    "name": "Nakshi Earrings",
+    "designStyle": "Repoussé Nakshi",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-nakshi-collection",
+      "antique-collection"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "sashtiapthapoorthi"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "akshaya-tritiya"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "20.4 g",
+    "featured": false,
+    "mainImage": "/images/earrings/nakshi-earrings.jpg",
+    "altImage": "/images/earrings/nakshi-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Deep hand-chased 22K gold Nakshi earrings celebrating traditional temple repoussé artistry."
+  },
+  {
+    "code": "SVGD-EAR-08",
+    "name": "Peacock Earrings",
+    "designStyle": "Mayura Peacock Motif",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings",
+      "jhumkas"
+    ],
+    "collectionSlugs": [
+      "peacock-collection",
+      "temple-collection"
+    ],
+    "occasionSlugs": [
+      "bharatanatyam",
+      "wedding-muhurtham"
+    ],
+    "festivalSlugs": [
+      "navaratri",
+      "vinayagar-chaturthi"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "21.6 g",
+    "featured": false,
+    "mainImage": "/images/earrings/peacock-earrings.jpg",
+    "altImage": "/images/earrings/peacock-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "22K gold Mayura peacock earrings featuring twin sculpted peacocks and delicate gold droplets."
+  },
+  {
+    "code": "SVGD-EAR-09",
+    "name": "Floral Gold Earrings",
+    "designStyle": "Lotus & Jasmine Cluster",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "everyday-gold",
+      "contemporary-designs"
+    ],
+    "occasionSlugs": [
+      "engagement",
+      "birthday",
+      "family-celebrations"
+    ],
+    "festivalSlugs": [
+      "pongal",
+      "aadi-perukku"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "11.8 g",
+    "featured": false,
+    "mainImage": "/images/earrings/floral-gold-earrings.jpg",
+    "altImage": "/images/earrings/floral-gold-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Sculpted lotus-stud 22K gold earrings suspending delicate jasmine-bud gold clusters."
+  },
+  {
+    "code": "SVGD-EAR-10",
+    "name": "Antique Gold Earrings",
+    "designStyle": "Burnished Heritage Patina",
+    "category": "Earrings",
+    "categoryId": "earrings",
+    "categoryIds": [
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "antique-collection",
+      "antique-treasures"
+    ],
+    "occasionSlugs": [
+      "reception",
+      "anniversary",
+      "sathabhishekam"
+    ],
+    "festivalSlugs": [
+      "deepavali",
+      "karthigai-deepam"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "19.0 g",
+    "featured": false,
+    "mainImage": "/images/earrings/antique-gold-earrings.jpg",
+    "altImage": "/images/earrings/antique-gold-earrings.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "22K antique gold earrings with warm heritage patina, paisley studs, and fine granulation."
+  },
+  {
+    "code": "SVGD-JHM-01",
+    "name": "Traditional Gold Jhumka",
+    "designStyle": "Classic Bell-Dome Jhumka",
+    "category": "Jhumkas",
+    "categoryId": "jhumkas",
+    "categoryIds": [
+      "jhumkas",
+      "earrings"
+    ],
+    "collectionSlugs": [
+      "royal-heritage",
+      "traditional-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "seemantham",
+      "kaadhu-kuthu"
+    ],
+    "festivalSlugs": [
+      "thai-pongal",
+      "akshaya-tritiya"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "22.5 g",
+    "featured": false,
+    "mainImage": "/images/jhumkas/traditional-gold-jhumka.jpg",
+    "altImage": "/images/jhumkas/traditional-gold-jhumka.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "Classic South Indian 22K bell-dome gold jhumkas with beaded rim and dangling ghungroo droplets."
+  },
+  {
+    "code": "SVGD-JHM-02",
+    "name": "Temple Gold Jhumka",
+    "designStyle": "Sanctum Dome Jhumka",
+    "category": "Jhumkas",
+    "categoryId": "jhumkas",
+    "categoryIds": [
+      "jhumkas",
+      "earrings",
+      "temple-jewellery"
+    ],
+    "collectionSlugs": [
+      "temple-nakshi-collection",
+      "temple-bridal"
+    ],
+    "occasionSlugs": [
+      "wedding-muhurtham",
+      "bharatanatyam",
+      "pooja"
+    ],
+    "festivalSlugs": [
+      "varalakshmi-vratham",
+      "navaratri"
+    ],
+    "purity": "22K (916) Gold",
+    "weight": "26.4 g",
+    "featured": false,
+    "mainImage": "/images/jhumkas/temple-gold-jhumka.jpg",
+    "altImage": "/images/jhumkas/temple-gold-jhumka.jpg",
+    "craftImage": "/images/craft-artisan.jpg",
+    "description": "22K temple-dome gold jhumkas featuring sculpted lotus motifs and architectural temple carvings."
+  }
+]
